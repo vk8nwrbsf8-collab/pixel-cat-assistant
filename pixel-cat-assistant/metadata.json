@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Cat Assistant",
+  "description": "A retro pixel-art style desktop cat that sits on your Mac Dock. Features walking, sleeping, custom reminders, and sedentary alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

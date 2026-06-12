@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "DotGothic16", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: "DotGothic16", sans-serif;
+  overflow: hidden; /* Prevent scrolling as this is a simulated desktop */
+}
+
+/* Pixel scaling fix */
+.pixelated {
+  image-rendering: pixelated;
+}
+
+/* Pixel speech bubble */
+.pixel-bubble {
+  position: relative;
+  background: white;
+  border: 4px solid black;
+  border-radius: 4px; /* Slight rounding for anti-aliasing optical illusion */
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+.pixel-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 12px 8px 0 8px;
+  border-style: solid;
+  border-color: black transparent transparent transparent;
+}
+
+.pixel-bubble::before {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 8px 6px 0 6px;
+  border-style: solid;
+  border-color: white transparent transparent transparent;
+  z-index: 10;
+}
